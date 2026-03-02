@@ -6,6 +6,7 @@ import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { KeyboardProvider } from "react-native-keyboard-controller";
 import { ErrorBoundary } from "@/components/ErrorBoundary";
 import { queryClient } from "@/lib/query-client";
+import { SubscriptionProvider } from "@/context/SubscriptionContext";
 import {
   useFonts,
   DMSans_400Regular,
@@ -23,6 +24,10 @@ function RootLayoutNav() {
       <Stack.Screen name="questionnaire" />
       <Stack.Screen name="disclaimer" />
       <Stack.Screen name="results" />
+      <Stack.Screen
+        name="subscription"
+        options={{ presentation: "modal", animation: "slide_from_bottom" }}
+      />
     </Stack>
   );
 }
@@ -48,7 +53,9 @@ export default function RootLayout() {
       <QueryClientProvider client={queryClient}>
         <GestureHandlerRootView style={{ flex: 1 }}>
           <KeyboardProvider>
-            <RootLayoutNav />
+            <SubscriptionProvider>
+              <RootLayoutNav />
+            </SubscriptionProvider>
           </KeyboardProvider>
         </GestureHandlerRootView>
       </QueryClientProvider>
