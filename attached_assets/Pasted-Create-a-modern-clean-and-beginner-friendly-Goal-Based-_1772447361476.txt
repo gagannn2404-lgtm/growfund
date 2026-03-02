@@ -1,0 +1,209 @@
+Create a modern, clean, and beginner-friendly Goal-Based Investment Guidance Mobile App for Indian users.
+
+The app’s purpose is to educate and guide users on where they may consider investing their money based on their goals, time horizon, and risk appetite.
+
+⚠️ The app must NOT provide direct stock names, crypto tips, buy/sell signals, or guaranteed returns.
+The app must clearly state that it provides informational and educational guidance only and is not financial or investment advice.
+1️⃣ Welcome Screen
+
+App name (e.g., InvestPath, GoalGrow, or SmartInvest Guide)
+
+Short subtitle:
+“Find investment paths based on your goals, time horizon, and risk comfort.”
+
+CTA button: “Start My Investment Plan”
+
+2️⃣ User Questionnaire (Step-by-Step, One Question per Screen)
+
+Design the questionnaire with progress indicator (e.g., Step 1 of 6) and simple language.
+
+🔹 Question 1: Investment Purpose
+
+Ask:
+
+Why do you want to invest your money?
+
+Options:
+
+Wealth creation
+
+Monthly / passive income
+
+Capital safety
+
+Beat inflation
+
+Specific goal (house, car, education, retirement)
+
+🔹 Question 2: Investment Time Horizon
+
+Ask:
+
+How long can you stay invested?
+
+Options:
+
+Short term (0–1 year)
+
+Medium term (1–5 years)
+
+Long term (5+ years)
+
+🔹 Question 3: Expected Yearly Return
+
+Ask:
+
+What kind of yearly return do you aim for?
+
+Options (with helper text):
+
+6–8% → Low risk, stable growth
+
+8–12% → Balanced growth
+
+12–18% → High growth with volatility
+
+18%+ → Very high risk, aggressive
+
+🔹 Question 4: Risk Tolerance
+
+Ask:
+
+How comfortable are you with market ups and downs?
+
+Options:
+
+Low risk (I prefer stability)
+
+Medium risk (Some ups and downs are okay)
+
+High risk (Volatility is fine for higher returns)
+
+🔹 Question 5: Investment Style
+
+Ask:
+
+How do you want to invest?
+
+Options:
+
+One-time lump sum
+
+Monthly SIP
+
+Both
+
+🔹 Question 6: Investment Amount (Optional)
+
+Ask:
+
+How much do you plan to invest?
+(Optional – user can skip)
+
+Options:
+
+Below ₹10,000
+
+₹10,000 – ₹50,000
+
+₹50,000 – ₹2,00,000
+
+Above ₹2,00,000
+
+📊 Recommendation Logic (Rule-Based)
+
+Based on user answers, generate asset-class level suggestions only.
+
+Example Mapping Rules:
+🟢 Short-Term + Low Risk:
+
+Fixed Deposits
+
+Liquid Mutual Funds
+
+Arbitrage Funds
+
+🟡 Medium-Term + Medium Risk:
+
+Hybrid Mutual Funds
+
+Debt + Equity mix
+
+Gold ETFs
+
+🔵 Long-Term + High Risk:
+
+Index Mutual Funds
+
+Diversified Equity Funds
+
+International Equity ETFs
+
+Small allocation to Gold
+
+📈 Results Screen (Main Output)
+
+Show:
+
+Risk Profile: Conservative / Balanced / Aggressive
+
+Suggested Investment Approach
+
+Pie Chart Asset Allocation
+
+Short explanation in simple language
+
+Example Text:
+
+Based on your goals and risk comfort, a balanced long-term approach may be suitable. Such portfolios generally aim for steady growth while managing risk.
+
+📉 Growth Projection (Optional but Powerful)
+
+Show estimated future value range
+
+Use wording like:
+“Illustrative projection based on historical averages, not guaranteed.”
+
+⚠️ Mandatory Disclaimer Section
+
+Display clearly before final results:
+
+“This app provides general educational information only and does not constitute financial, investment, or legal advice. Market investments are subject to risk. Please consult a SEBI-registered financial advisor before making investment decisions.”
+
+Require user to tap “I Understand”.
+
+🎨 UI / UX Guidelines
+
+Minimal & clean design
+
+Large buttons, easy English
+
+Light colors (white, blue, green)
+
+Charts: Pie + simple line chart
+
+Support dark mode (optional)
+
+💰 Future Monetization Hooks (Do Not Implement Now)
+
+Premium goal tracking
+
+Rebalancing reminders
+
+Inflation-adjusted planning
+
+Advisor marketplace integration
+
+🛠️ Technical Preferences
+
+Mobile-first
+
+Android-friendly
+
+Scalable architecture
+
+Rule-based logic (no AI required initially)
+
+✅ Final Instruction
+
+Build this as a safe, compliant, educational investment guidance app focused on helping users understand where they may consider investing based on their goals, not telling them what to buy.
